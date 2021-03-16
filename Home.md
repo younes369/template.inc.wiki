@@ -9,6 +9,7 @@ F = file
 ------(F) main.js (server)<br>
 ------(D) rest of back end (modules, etc.)<br>
 ------(D) public (ejs view & homepage)<br>
+---------(D) assets (images, videos, etc.)<br>
 ---------(D) css (homepage & utilities)<br>
 ---------(D) js (general js modules, functions, constants, etc.)<br>
 ---------(D) partials (ejs templates: headers, footers, etc.)<br>
