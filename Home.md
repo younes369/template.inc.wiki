@@ -1,6 +1,6 @@
 Welcome to the template.inc wiki!
 
-Here's a brief non-strict breakdown of the file structure:
+Here's a brief, non-strict breakdown of the file structure:
 
 D = directory, 
 F = file
