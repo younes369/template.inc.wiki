@@ -5,7 +5,7 @@ Store Template File Structure
 D = directory 
 F = file
 
----root
+---root<br>
 ------(F) main.js (server)
 ------(D) rest of back end (modules, etc.)
 ------(D) public (ejs view & homepage) 
