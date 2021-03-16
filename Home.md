@@ -2,7 +2,7 @@ Welcome to the template.inc wiki!
 
 Store Template File Structure 
 
-D = directory 
+D = directory, 
 F = file
 
 ---root<br>
