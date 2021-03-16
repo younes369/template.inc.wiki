@@ -1,6 +1,6 @@
 Welcome to the template.inc wiki!
 
-Store Template File Structure 
+Here's an a brief non-strict breakdown of the file structure:
 
 D = directory, 
 F = file
